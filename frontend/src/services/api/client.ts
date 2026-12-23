@@ -3,7 +3,7 @@ import axios, { AxiosError } from 'axios';
 import type { ApiError } from '@/types';
 
 const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://localhost:8081/api/v1';
+  import.meta.env.VITE_API_BASE_URL || 'https://study-sprint-ai.onrender.com';
 
 export const apiClient = axios.create({
   baseURL: API_BASE_URL,
