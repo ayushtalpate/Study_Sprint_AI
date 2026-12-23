@@ -5,5 +5,5 @@ target/
 .vscode/
 *.iml
 .env
-.env.*
+.env.example
 logs/

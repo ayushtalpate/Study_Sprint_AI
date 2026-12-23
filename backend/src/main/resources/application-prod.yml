@@ -6,6 +6,7 @@ spring:
 
 app:
   jwt:
+    secret: 9fpoYeUVf6YHvP+C3y4Sg9WeicRwljYSkoQTCCyYeRKh+AAa/VFmueRSBqqpeI5g
     cookie-secure: true
     cookie-same-site: ${JWT_COOKIE_SAME_SITE:None}
   mail:
